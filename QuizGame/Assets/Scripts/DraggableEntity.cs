@@ -34,11 +34,18 @@ public class DraggableEntity : MonoBehaviour, IBeginDragHandler, IDragHandler, I
         {
             Debug.Log("Doğru!");
             gameObject.SetActive(false);
+            if (hintController != null)
+            {
+                hintController.Hide();
+            }
         }
         else
         {
-            Debug.Log("Yanlış, ipucu gösterilecek.");
             rectTransform.anchoredPosition = startPosition;
+            if (hintController != null)
+            {
+                hintController.Show(hintText);
+            }
         }
     }
 
@@ -58,4 +65,7 @@ public class DraggableEntity : MonoBehaviour, IBeginDragHandler, IDragHandler, I
 
         return null;
     }
+
+    [SerializeField] private HintController hintController;
+    [SerializeField] private string hintText;
 }
