@@ -22,7 +22,11 @@ public class MainMenuController : MonoBehaviour
 
     private void OnOptionsClicked()
     {
+<<<<<<< HEAD
         SceneManager.LoadScene("OptionsScene");
+=======
+        Debug.Log("Ayarlar henüz eklenmedi.");
+>>>>>>> origin/master
     }
 
     private void OnQuitClicked()
