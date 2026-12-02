@@ -64,6 +64,7 @@ public class DraggableEntity : MonoBehaviour, IBeginDragHandler, IDragHandler, I
         else
         {
             rectTransform.anchoredPosition = startPosition;
+            board.OnWrong();
 
             if (hintController != null)
             {
