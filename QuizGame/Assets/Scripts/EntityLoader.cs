@@ -58,6 +58,9 @@ public static class EntityLoader
         {
             Debug.LogWarning("Görsel bulunamadı: " + spriteKey);
         }
+
+        Debug.Log("Sprite aranıyor: " + spriteKey + " -> " + (sprite == null ? "NULL" : sprite.name));
+        
         return sprite;
     }
 
