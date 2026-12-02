@@ -1,0 +1,4 @@
+id,name,category,hint,spriteKey
+kedi,Kedi,Hayvan,"Miyavlar ve tüyleri vardır. Evde de beslenebilir.",kedi
+cicek,Çiçek,Bitki,"Güneşi ve suyu sever. Canlıdır ama yerinden yürüyüp gidemez.",cicek
+masa,Masa,Cansız,"Üzerine şeyler koyabilirsin. Büyür, beslenir ya da yaşlanmaz.",masa
