@@ -1,4 +1,101 @@
 id,name,category,hint,spriteKey
-kedi,Kedi,Hayvan,"Miyavlar ve tüyleri vardır. Evde de beslenebilir.",kedi
-cicek,Çiçek,Bitki,"Güneşi ve suyu sever. Canlıdır ama yerinden yürüyüp gidemez.",cicek
+kedi,Kedi,Hayvan,Miyavlar ve tüyleri vardır. Evde de beslenebilir.,kedi
+cicek,Çiçek,Bitki,Güneşi ve suyu sever. Canlıdır ama yerinden yürüyüp gidemez.,cicek
 masa,Masa,Cansız,"Üzerine şeyler koyabilirsin. Büyür, beslenir ya da yaşlanmaz.",masa
+kopek,Köpek,Hayvan,Havlar ve sadık bir dosttur. Kuyruğunu sallayarak sevincini gösterir.,kopek
+kus,Kuş,Hayvan,Kanatları ve tüyleri vardır. Gökyüzünde uçabilir ve cıvıldar.,kus
+balik,Balık,Hayvan,Suda yaşar ve solungaçlarıyla nefes alır. Yüzgeçleriyle yüzer.,balik
+at,At,Hayvan,Çok hızlı koşabilir. İnsanlar binicilik için onu eğitir.,at
+inek,İnek,Hayvan,"Çiftlikte yaşar, ot yer ve bize süt verir.",inek
+tavuk,Tavuk,Hayvan,"Kümes hayvanıdır, kanatları vardır ama uzağa uçamaz. Yumurta verir.",tavuk
+aslan,Aslan,Hayvan,Ormanların kralı olarak bilinir. Gür bir yelesi vardır ve kükreyebilir.,aslan
+fil,Fil,Hayvan,Karada yaşayan en büyük hayvandır. Uzun bir hortumu ve büyük kulakları vardır.,fil
+zurafa,Zürafa,Hayvan,Çok uzun bir boynu vardır. Yüksek ağaçların yapraklarını kolayca yer.,zurafa
+maymun,Maymun,Hayvan,Ağaçlara çok hızlı tırmanır. Muz yemeyi çok sever.,maymun
+tavsan,Tavşan,Hayvan,Uzun kulakları vardır ve zıplayarak hareket eder. Havuç yemeyi sever.,tavsan
+kaplumbaga,Kaplumbağa,Hayvan,Sırtında sert bir kabuk taşır ve çok yavaş yürür.,kaplumbaga
+ari,Arı,Hayvan,Çiçeklerden polen toplar ve bal yapar. Vızıldayarak uçar.,ari
+kelebek,Kelebek,Hayvan,Renkli kanatları vardır. Tırtıl olarak başlayıp sonradan kanatlanır.,kelebek
+penguen,Penguen,Hayvan,"Soğuk kutuplarda yaşar. Bir kuştur ama uçamaz, çok iyi yüzer.",penguen
+yunus,Yunus,Hayvan,Denizde yaşayan çok zeki bir memelidir. Suyun dışına zıplayabilir.,yunus
+kopekbaligi,Köpekbalığı,Hayvan,Okyanuslarda yaşayan keskin dişli büyük bir balıktır.,kopekbaligi
+kurbaga,Kurbağa,Hayvan,Hem suda hem karada yaşayabilir. Zıplar ve vıraklar.,kurbaga
+yilan,Yılan,Hayvan,"Bacakları yoktur, yerde sürünerek hareket eder.",yilan
+ayi,Ayı,Hayvan,Büyük ve tüylü bir orman hayvanıdır. Kış uykusuna yatar ve balı sever.,ayi
+tilki,Tilki,Hayvan,Turuncu tüyleri ve kabarık bir kuyruğu vardır. Kurnazlığıyla bilinir.,tilki
+baykus,Baykuş,Hayvan,"Geceleri aktiftir, büyük gözleri vardır ve kafasını çok fazla döndürebilir.",baykus
+kartal,Kartal,Hayvan,Çok keskin gözlere sahip yırtıcı bir kuştur. Yüksek dağlarda yuva yapar.,kartal
+koyun,Koyun,Hayvan,Üzeri yumuşak yünlerle kaplıdır. Çiftliklerde otlar ve meler.,koyun
+keci,Keçi,Hayvan,Dağlık yerlere kolayca tırmanır. Sakalı ve boynuzları vardır.,keci
+ordek,Ördek,Hayvan,Perdeli ayaklarıyla suda yüzer ve vakvaklar.,ordek
+sincap,Sincap,Hayvan,"Ağaçlarda yaşar, fındık ve ceviz toplar. Kabarık bir kuyruğu vardır.",sincap
+kirpi,Kirpi,Hayvan,Sırtı dikenlerle kaplıdır. Tehlike anında top gibi kıvrılır.,kirpi
+karinca,Karınca,Hayvan,Çok küçük ama çok çalışkan bir böcektir. Kendi ağırlığının kat kat fazlasını taşır.,karinca
+ahtapot,Ahtapot,Hayvan,Denizde yaşar ve sekiz tane kolu vardır. Tehlike anında mürekkep püskürtür.,ahtapot
+timsah,Timsah,Hayvan,"Nehirlerde yaşar, pullu derisi ve çok güçlü çenesi vardır.",timsah
+deve,Deve,Hayvan,Çölde yaşar ve sırtındaki hörgüçler sayesinde susuzluğa uzun süre dayanır.,deve
+kanguru,Kanguru,Hayvan,Güçlü arka ayaklarıyla zıplar. Yavrusunu karnındaki kesede taşır.,kanguru
+agac,Ağaç,Bitki,"Kalın bir gövdesi, dalları ve yaprakları vardır. Bize oksijen ve gölge sağlar.",agac
+gul,Gül,Bitki,Güzel kokulu yaprakları ve gövdesinde dikenleri olan popüler bir çiçektir.,gul
+papatya,Papatya,Bitki,"Ortası sarı, kenarları beyaz yapraklı bir kır çiçeğidir.",papatya
+lale,Lale,Bitki,"Baharda açan, kadeh şeklinde renkli yaprakları olan soğanlı bir bitkidir.",lale
+kaktus,Kaktüs,Bitki,"Çölde yaşar, yaprakları yerine dikenleri vardır ve çok az suya ihtiyaç duyar.",kaktus
+cam_agaci,Çam Ağacı,Bitki,İğne yapraklıdır ve kışın bile yapraklarını dökmez. Kozalakları vardır.,cam_agaci
+palmiye,Palmiye,Bitki,Sıcak iklimlerde yetişir. Uzun bir gövdesi ve tepesinde büyük yaprakları vardır.,palmiye
+aycicegi,Ayçiçeği,Bitki,Sarı büyük bir çiçektir ve başını güneşe doğru çevirir. Çekirdek verir.,aycicegi
+elma_agaci,Elma Ağacı,Bitki,"İlkbaharda çiçek açar, sonbaharda kırmızı veya yeşil sulu meyveler verir.",elma_agaci
+cilek_bitkisi,Çilek Bitkisi,Bitki,Toprağa yakın büyür ve üzerinde küçük çekirdekleri olan kırmızı meyveler verir.,cilek_bitkisi
+bugday,Buğday,Bitki,Tarlalarda yetişir. Başaklarından un elde edilir ve ekmek yapılır.,bugday
+misir_bitkisi,Mısır,Bitki,Uzun saplı bir tarla bitkisidir. Koçanlarında sarı taneler yetişir.,misir_bitkisi
+domates_bitkisi,Domates Fidesi,Bitki,"Bahçelerde yetişir, yeşil yapraklarının arasında kırmızı sulu meyveler büyütür.",domates_bitkisi
+havuc_bitkisi,Havuç,Bitki,"Yaprakları toprağın üstünde, turuncu kökü ise toprağın altında büyür.",havuc_bitkisi
+patates_bitkisi,Patates,Bitki,Yumruları toprağın altında yetişen besleyici bir bitkidir.,patates_bitkisi
+menekse,Menekşe,Bitki,"Genellikle mor renkli çiçekler açan, saksıda da yetişebilen küçük bir bitkidir.",menekse
+orkide,Orkide,Bitki,"Zarif çiçekleri olan, özel bakım isteyen süs bitkisidir.",orkide
+sarmasik,Sarmaşık,Bitki,Duvarlara veya ağaçlara tutunarak yukarı doğru tırmanan yeşil bir bitkidir.,sarmasik
+yosun,Yosun,Bitki,Nemli taşların ve ağaç gövdelerinin üzerini kadife gibi kaplayan küçük bitkidir.,yosun
+egrelti_otu,Eğrelti Otu,Bitki,"Ormanların gölgeli yerlerinde yetişen, çiçek açmayan parçalı yapraklı bitkidir.",egrelti_otu
+bambu,Bambu,Bitki,"Çok hızlı uzayan, içi boş ve sert gövdeli dev bir ot türüdür.",bambu
+zeytin_agaci,Zeytin Ağacı,Bitki,Gümüşi yeşil yaprakları vardır. Çok uzun yıllar yaşar ve zeytin verir.,zeytin_agaci
+uzum_asmasi,Üzüm Asması,Bitki,Dalları uzayarak yayılır ve salkım halinde üzümler yetiştirir.,uzum_asmasi
+karpuz_bitkisi,Karpuz,Bitki,Toprak üzerinde yayılan kolları vardır ve dışı yeşil içi kırmızı büyük meyveler verir.,karpuz_bitkisi
+nane,Nane,Bitki,Yaprakları ferahlatıcı ve keskin kokuludur. Yemeklerde ve çaylarda kullanılır.,nane
+lavanta,Lavanta,Bitki,Mor çiçekleri ve çok rahatlatıcı bir kokusu olan çalı türü bitkidir.,lavanta
+nilufer,Nilüfer,Bitki,Durgun suların ve göletlerin yüzeyinde yüzen büyük yapraklı su çiçeğidir.,nilufer
+mese_agaci,Meşe Ağacı,Bitki,Çok güçlü ve kalın gövdeli bir orman ağacıdır. Palamut adı verilen meyveleri vardır.,mese_agaci
+sogut_agaci,Söğüt Ağacı,Bitki,"Su kenarlarını sever, ince ve uzun dalları aşağıya doğru sarkar.",sogut_agaci
+portakal_agaci,Portakal Ağacı,Bitki,Sıcak bölgelerde yetişir ve C vitamini deposu turuncu meyveler verir.,portakal_agaci
+muz_agaci,Muz Ağacı,Bitki,Çok geniş yaprakları vardır ve salkım şeklinde sarı meyveler verir.,muz_agaci
+cim,Çim,Bitki,Parkları ve bahçeleri yeşil bir halı gibi kaplayan kısa otlardır.,cim
+sandalye,Sandalye,Cansız,Üzerine oturmak için kullanılır. Genellikle dört ayağı ve sırtlığı vardır.,sandalye
+kalem,Kalem,Cansız,Kağıda yazı yazmak veya resim çizmek için kullanılır. Canlı değildir.,kalem
+kitap,Kitap,Cansız,İçinde bilgi veya hikayeler barındıran kağıt sayfalardan oluşur.,kitap
+top,Top,Cansız,"Yuvarlaktır, zıplar ve oyun oynamak için kullanılır. Kendi kendine hareket edemez.",top
+araba,Araba,Cansız,Dört tekerleği ve motoru vardır. İnsanları bir yerden bir yere taşır.,araba
+tas,Taş,Cansız,"Doğada bulunan sert bir maddedir. Büyümez, nefes almaz ve hareket etmez.",tas
+bardak,Bardak,Cansız,İçine su veya meyve suyu koyup içmek için kullanılan cam ya da plastik eşyadır.,bardak
+telefon,Telefon,Cansız,Uzaktaki insanlarla konuşmak ve mesajlaşmak için kullanılan elektronik cihazdır.,telefon
+bilgisayar,Bilgisayar,Cansız,"Ekranı ve klavyesi vardır. Bilgi işlemek, oyun oynamak ve çalışmak için kullanılır.",bilgisayar
+saat,Saat,Cansız,Zamanı gösterir. Akrebi ve yelkovanı döner ama canlı değildir.,saat
+lamba,Lamba,Cansız,Elektrikle çalışır ve karanlık odaları aydınlatır.,lamba
+anahtar,Anahtar,Cansız,Metalden yapılır ve kilitli kapıları açmaya yarar.,anahtar
+makas,Makas,Cansız,Kağıt veya kumaş kesmek için kullanılan iki bıçaklı alettir.,makas
+canta,Çanta,Cansız,Eşyalarımızı içine koyup yanımızda taşımamıza yarayan eşyadır.,canta
+ayakkabi,Ayakkabı,Cansız,Dışarı çıkarken ayaklarımızı korumak için giydiğimiz eşyadır.,ayakkabi
+semsiye,Şemsiye,Cansız,Yağmurda ıslanmamak veya güneşten korunmak için açılıp başımızın üstünde tutulur.,semsiye
+bisiklet,Bisiklet,Cansız,İki tekerleği vardır. Pedallarını çevirerek süreriz ama beslenmeye ihtiyacı yoktur.,bisiklet
+ucak,Uçak,Cansız,Kanatları ve motorları vardır. Kuşlar gibi gökyüzünde uçar ama metalden yapılmıştır.,ucak
+gemi,Gemi,Cansız,Denizlerde yüzen çok büyük bir ulaşım aracıdır.,gemi
+ev,Ev,Cansız,"İnsanların içinde barındığı, tuğla ve betondan yapılmış yapıdır.",ev
+pencere,Pencere,Cansız,"Duvarlarda bulunur, camdan yapılmıştır ve içeri ışık girmesini sağlar.",pencere
+kapi,Kapı,Cansız,Odalara veya binalara girip çıkmak için açılıp kapanan bölmedir.,kapi
+yastik,Yastık,Cansız,Uyurken başımızı koyduğumuz yumuşak eşyadır.,yastik
+kasik,Kaşık,Cansız,Çorba veya sulu yemekleri yemek için kullanılan mutfak gerecidir.,kasik
+tabak,Tabak,Cansız,İçine yemek koyup servis yaptığımız yuvarlak mutfak eşyasıdır.,tabak
+televizyon,Televizyon,Cansız,Görüntü ve ses yayınlarını izlememizi sağlayan ekranlı cihazdır.,televizyon
+buzdolabi,Buzdolabı,Cansız,Yiyeceklerin bozulmaması için içini soğuk tutan beyaz eşyadır.,buzdolabi
+supurge,Süpürge,Cansız,Yerdeki tozları ve kirleri temizlemek için kullanılan alettir.,supurge
+ayna,Ayna,Cansız,Karşısına geçtiğimizde kendi görüntümüzü yansıtan cam yüzeydir.,ayna
+tarak,Tarak,Cansız,Saçlarımızı düzeltmek için kullandığımız dişli alettir.,tarak
+firca,Fırça,Cansız,"Resim yapmak, boya sürmek veya temizlik için kullanılan kıllı araçtır.",firca
+cekic,Çekiç,Cansız,Çivi çakmak için kullanılan ağır başlı el aletidir.,cekic
