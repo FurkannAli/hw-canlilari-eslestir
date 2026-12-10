@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6a245da3058eac4479094eb414045cb4
+guid: f49a58518cd7456429c6b94b4f01c144
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1043239441667664304
-    second: masa_0
+      213: -7984667525316780672
+    second: ucak_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: masa_0
+      name: ucak_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 17
-        width: 309
-        height: 314
+        x: 0
+        y: 0
+        width: 407
+        height: 274
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 056d8bf414ba581f0800000000000000
-      internalID: -1043239441667664304
+      spriteID: 08d55e7b033c03190800000000000000
+      internalID: -7984667525316780672
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      masa_0: -1043239441667664304
+      ucak_0: -7984667525316780672
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

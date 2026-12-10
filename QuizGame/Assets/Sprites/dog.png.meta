@@ -103,10 +103,10 @@ TextureImporter:
       name: dog_0
       rect:
         serializedVersion: 2
-        x: 16
-        y: 21
-        width: 560
-        height: 406
+        x: 0
+        y: 0
+        width: 271
+        height: 347
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
