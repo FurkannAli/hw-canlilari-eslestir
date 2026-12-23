@@ -51,6 +51,8 @@ public class DraggableEntity : MonoBehaviour, IBeginDragHandler, IDragHandler, I
 
         CategoryBox target = FindCategoryUnderPointer(eventData);
 
+        if (AudioManager.Instance != null) AudioManager.Instance.PlayCorrect();
+
         if (target != null && target.CategoryName == correctCategory)
         {
             if (hintController != null)
@@ -63,6 +65,8 @@ public class DraggableEntity : MonoBehaviour, IBeginDragHandler, IDragHandler, I
         }
         else
         {
+            if (AudioManager.Instance != null) AudioManager.Instance.PlayWrong();
+
             rectTransform.anchoredPosition = startPosition;
             board.OnWrong();
 
